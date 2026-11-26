@@ -52,5 +52,8 @@ channel = "stable-25_05"
 [userenv.production]
 REPLIT_APP_URL = "https://Jusoor-ENT.replit.app"
 
+[userenv.shared]
+JUSOOR_BOOTSTRAP_COORDINATOR_EMAIL = "muayad.khamis97@gmail.com"
+
 [deployment]
 deploymentTarget = "cloudrun"
