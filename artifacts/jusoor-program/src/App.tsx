@@ -1715,7 +1715,7 @@ function AuthLanding() {
 }
 
 function AuthLoading() {
-  return <main className="auth-status-page"><div className="brand-mark">J</div><LanguageToggle /><p>{t('Checking your staff access…')}</p></main>;
+  return <main className="auth-status-page"><div className="brand-mark">J</div><LanguageToggle /><p>{t('Loading…')}</p></main>;
 }
 
 function AccessDenied({ retry }: { retry?: () => void }) {

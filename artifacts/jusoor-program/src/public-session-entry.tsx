@@ -29,9 +29,9 @@ function SessionContent({ mode, onAuthenticated }: { mode: 'landing' | 'particip
     return <Suspense fallback={null}><AuthPage mode={signUp ? 'sign-up' : 'sign-in'} /></Suspense>;
   }
   if (!isLoaded) return mode === 'participant'
-    ? <main className="auth-status-page" role="status"><p>{t('Checking your staff access…')}</p></main>
+    ? <main className="auth-status-page" role="status"><p>{t('Loading…')}</p></main>
     : null;
-  if (isSignedIn) return <Suspense fallback={<main className="auth-status-page" role="status"><p>{t('Checking your staff access…')}</p></main>}><FullApp sessionProvided /></Suspense>;
+  if (isSignedIn) return <Suspense fallback={<main className="auth-status-page" role="status"><p>{t('Loading…')}</p></main>}><FullApp sessionProvided /></Suspense>;
   if (mode === 'participant') return <Suspense fallback={null}><AuthPage mode="sign-in" participantRedirect /></Suspense>;
   return null;
 }

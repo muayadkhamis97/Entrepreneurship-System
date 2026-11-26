@@ -563,7 +563,7 @@ export const arabicTranslations: Record<string, string> = {
   'Sign out, then sign in again to refresh your session.': 'سجّل الخروج ثم الدخول مجدداً لتحديث جلستك.',
   'Your program data is still protected. Check your connection and try again.': 'بيانات البرنامج محمية. تحقّق من اتصالك وحاول مجدداً.',
   'Try again': 'حاول مجدداً',
-  'Checking your staff access…': 'جارٍ التحقق من صلاحية دخولك…',
+  'Loading…': 'جارٍ التحميل…',
   'Welcome back.': 'أهلاً بعودتك.',
   'Your journey, in view.': 'رحلتك أمامك.',
   'Sign in to continue to your program workspace or founder progress.': 'سجّل الدخول إلى مساحة عمل البرنامج أو لمتابعة طلبك.',
