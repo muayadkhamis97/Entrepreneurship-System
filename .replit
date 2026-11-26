@@ -51,3 +51,6 @@ channel = "stable-25_05"
 
 [userenv.production]
 REPLIT_APP_URL = "https://Jusoor-ENT.replit.app"
+
+[deployment]
+deploymentTarget = "cloudrun"
