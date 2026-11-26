@@ -1,0 +1,49 @@
+modules = ["nodejs-24", "python-base-3.13", "postgresql-16"]
+
+[[ports]]
+localPort = 8080
+externalPort = 8080
+
+[[ports]]
+localPort = 19333
+externalPort = 3000
+
+[[ports]]
+localPort = 21236
+externalPort = 80
+
+[[ports]]
+localPort = 21337
+externalPort = 3001
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "artifacts/api-server: API Server"
+
+[[workflows.workflow]]
+name = "artifacts/api-server: API Server"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "env PORT=8080 pnpm --filter @workspace/api-server run dev"
+waitForPort = 8080
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+[nix]
+channel = "stable-25_05"
+
+[userenv]
+
+[userenv.production]
+REPLIT_APP_URL = "https://Jusoor-ENT.replit.app"

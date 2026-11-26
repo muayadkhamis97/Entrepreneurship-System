@@ -1,0 +1,247 @@
+/*
+ * Shared application styling bridge: all color, type and radius decisions
+ * resolve to Program Editorial's generated theme tokens.
+ */
+
+:root { --ph-title: 1.5rem; --ph-display: clamp(2rem, 3.6vw, 2.75rem); }
+
+:where(.workspace, .intake-page, .role-workspace, .analytics-page, .auth-page) {
+  color: hsl(var(--foreground));
+  font-family: var(--app-font-sans);
+}
+
+.workspace *,
+.intake-page *,
+.role-workspace *,
+.analytics-page *,
+.auth-page * {
+  font-family: var(--app-font-sans);
+}
+
+.workspace :is(h1, h2, h3),
+.intake-page :is(h1, h2, h3),
+.role-workspace :is(h1, h2, h3),
+.analytics-page :is(h1, h2, h3),
+.auth-page :is(h1, h2, h3) {
+  font-family: var(--app-font-serif);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.app-title,
+.branding-preview-body h3 {
+  font-family: var(--app-font-serif);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.workspace :is(.eyebrow, .workspace-tag, .today-label, .crumb, .footer, .mono,
+  .metric-trend, .role-chip, .receipt-code, .course-meta-label, thead th),
+.intake-page :is(.eyebrow, .footer, .mono, .receipt-code),
+.role-workspace :is(.eyebrow, .footer, .mono),
+.analytics-page :is(.eyebrow, .footer, .mono, thead th),
+.auth-page :is(.eyebrow, .mono) {
+  font-family: var(--app-font-mono);
+}
+
+:where(
+  .panel,
+  .metric-card,
+  .program-card,
+  .course-module-card,
+  .course-aside,
+  .intake-note,
+  .intake-aside,
+  .intake-success,
+  .application-detail-card,
+  .review-aside,
+  .participant-card,
+  .branding-form,
+  .branding-preview-wrap,
+  .empty-icon
+) {
+  border-radius: var(--radius-lg);
+  box-shadow: none;
+}
+
+:where(.panel, .metric-card, .program-card, .course-module-card, .course-aside,
+  .intake-aside, .intake-success, .application-detail-card, .review-aside,
+  .participant-card, .branding-form) {
+  border-color: hsl(var(--border));
+}
+
+:where(.nav-link, .profile-signout, .mobile-signout, .session-join, .row-arrow) {
+  transition-property: color, background-color, border-color, transform;
+  transition-duration: 200ms;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: hsl(var(--sidebar-foreground));
+  background: hsl(var(--sidebar-accent));
+}
+
+.nav-link.active::before {
+  background: hsl(var(--sidebar-primary));
+}
+
+.sidebar-note {
+  border-color: hsl(var(--sidebar-border));
+  background: hsl(var(--sidebar-accent));
+}
+
+.profile {
+  border-color: hsl(var(--sidebar-border));
+}
+
+.live-dot {
+  background: hsl(var(--sidebar-primary));
+  box-shadow: none;
+}
+
+.metric-sand::before {
+  background: hsl(var(--chart-4));
+}
+
+.metric-sand .metric-icon {
+  color: hsl(var(--chart-4));
+  background: hsl(var(--chart-4) / .1);
+}
+
+.stage-fill-1 { background: hsl(var(--chart-1)); }
+.stage-fill-2 { background: hsl(var(--chart-2)); }
+.stage-fill-3 { background: hsl(var(--chart-3)); }
+.stage-fill-4 { background: hsl(var(--chart-4)); }
+
+.company-monogram {
+  background: hsl(var(--primary) / .1);
+  color: hsl(var(--primary));
+}
+
+:where(.button, .ana-button, .api-button, .ana-tool) {
+  border-radius: var(--radius);
+  font-family: var(--app-font-sans);
+}
+
+.program-controls,
+:root {
+  --program-control-radius: var(--radius);
+}
+
+:where(input:not([type="checkbox"]):not([type="radio"]):not([type="color"]),
+  select, textarea, .form-control) {
+  border-color: hsl(var(--border));
+  border-radius: var(--radius);
+  background-color: hsl(var(--card));
+  color: hsl(var(--foreground));
+  font-family: var(--app-font-sans);
+}
+
+:where(input, select, textarea, .form-control):focus-visible {
+  border-color: hsl(var(--ring));
+  outline-color: hsl(var(--ring));
+}
+
+:where(input, textarea, [contenteditable="true"])::placeholder {
+  color: hsl(var(--muted-foreground));
+  opacity: 1;
+}
+
+.badge,
+.role-chip,
+.participant-material-mode {
+  border-radius: var(--radius);
+  font-family: var(--app-font-mono);
+}
+
+.badge-good,
+.badge-neutral {
+  border-color: hsl(var(--primary) / .2);
+  background: hsl(var(--primary) / .1);
+  color: hsl(var(--primary));
+}
+
+.badge-warm {
+  border-color: hsl(var(--accent) / .2);
+  background: hsl(var(--accent) / .1);
+  color: hsl(var(--accent));
+}
+
+.badge-bad {
+  border-color: hsl(var(--destructive) / .2);
+  background: hsl(var(--destructive) / .1);
+  color: hsl(var(--destructive));
+}
+
+:where(.table-wrap, .ana-table-scroll, .access-table-wrap, .lp-history-table-wrap) {
+  border-radius: var(--radius);
+}
+
+@media (max-width: 760px) {
+  .sidebar {
+    border-inline-end: 1px solid hsl(var(--sidebar-border));
+  }
+
+  .page-content {
+    padding-block: calc(var(--spacing) * 6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(.nav-link, .profile-signout, .mobile-signout, .session-join, .row-arrow) {
+    transition-duration: 0ms;
+  }
+}
+
+/* ---------------------------------------------------------------
+ * Compact desktop workspace (redesign). One shared layer; page CSS
+ * should not re-declare these sizes. Tokens only.
+ * ------------------------------------------------------------- */
+.sidebar { width: 232px; flex-basis: 232px; padding: 20px 14px 14px; }
+.main-panel { margin-inline-start: 232px; }
+.nav-link { min-height: 36px; font-size: var(--type-body-min); gap: 10px; }
+.topbar { height: 52px; flex-basis: 52px; padding-inline: calc(var(--spacing) * 6); }
+.page-heading h1, .role-heading h1, .participant-header h1 { font-size: var(--ph-title); line-height: 1.25; letter-spacing: -.01em; margin: 4px 0 2px; }
+.page-heading p { font-size: var(--type-body-min); }
+.metric-value { font-size: 1.5rem; margin-top: 6px; letter-spacing: -.02em; }
+
+/* Tables: fit the content area; scroll inside the wrapper only when needed. */
+.table-wrap table, .ana-table-scroll table { min-width: 640px; }
+thead th { font: 600 var(--type-body-min)/1.4 var(--app-font-mono); letter-spacing: .04em; padding: 8px 12px; background: hsl(var(--muted) / .5); }
+tbody td { font-size: var(--type-body-min); padding: 9px 12px; vertical-align: middle; }
+tbody tr:hover > td { background: hsl(var(--muted) / .3); }
+
+/* Readable status badges (were 8px). */
+.badge { gap: 6px; padding: 3px 8px; font-size: var(--type-caption-min); line-height: 1.4; font-weight: 500; border: 1px solid transparent; }
+.badge > span:first-child:empty { width: 6px; height: 6px; border-radius: 999px; background: currentColor; }
+
+.icon-button { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: var(--radius); }
+.icon-button:hover { background: hsl(var(--muted)); }
+.form-control { height: 36px; font-size: var(--type-body-min); }
+textarea.form-control { height: auto; }
+
+/* Dialogs */
+.modal-card, .confirm-card { border-radius: var(--radius-lg); box-shadow: 0 16px 48px hsl(var(--foreground) / .18); }
+.modal-head h2, .confirm-card h2 { font-size: 1.125rem; line-height: 1.3; }
+
+/* Empty / error states: composed, not oversized. */
+.empty-panel { padding: calc(var(--spacing) * 8) calc(var(--spacing) * 5); gap: calc(var(--spacing) * 2); }
+.empty-panel h3 { font-size: .9375rem; margin: 0; }
+.empty-panel p { font-size: var(--type-body-min); margin: 0; }
+
+/* Public / participant / specialist surfaces share the same heading scale. */
+.intake-brand small, .intake-footer { font-size: var(--type-caption-min); }
+.participant-card, .application-detail-card, .intake-aside { border-color: hsl(var(--border)); background: hsl(var(--card)); }
+.participant-entry-copy b { font-size: var(--type-body-min); }
+.participant-entry-copy span, .participant-entry-links a { font-size: var(--type-body-min); }
+
+@media (max-width: 1100px) {
+  .sidebar { width: 208px; flex-basis: 208px; }
+  .main-panel { margin-inline-start: 208px; }
+  .page-content { padding-inline: calc(var(--spacing) * 5); }
+}
+@media (max-width: 760px) {
+  .main-panel { margin-inline-start: 0; }
+  .page-content { padding-inline: calc(var(--spacing) * 4); }
+  .page-heading { flex-direction: column; align-items: stretch; }
+}

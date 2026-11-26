@@ -1,0 +1,295 @@
+.editorial-landing {
+  min-height: 100dvh;
+  overflow-wrap: anywhere;
+}
+
+.editorial-landing * {
+  box-sizing: border-box;
+}
+
+.editorial-top,
+.editorial-content {
+  width: min(1180px, calc(100% - var(--landing-gutter)));
+  margin-inline: auto;
+}
+
+.editorial-top {
+  --landing-gutter: calc(var(--spacing) * 12);
+  min-height: calc(var(--spacing) * 22);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(var(--spacing) * 6);
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.editorial-content {
+  --landing-gutter: calc(var(--spacing) * 12);
+  padding-block: calc(var(--spacing) * 12) calc(var(--spacing) * 8);
+}
+
+.editorial-brand {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.editorial-brand-name {
+  min-width: 0;
+}
+
+.editorial-brand b {
+  display: block;
+  font: 700 18px var(--editorial-font-serif);
+  overflow-wrap: anywhere;
+}
+
+.editorial-brand-name > span {
+  display: block;
+  margin-top: var(--spacing);
+}
+
+.editorial-brand img {
+  width: calc(var(--spacing) * 10);
+  height: calc(var(--spacing) * 10);
+  object-fit: contain;
+}
+
+.editorial-mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: calc(var(--spacing) * 10);
+  height: calc(var(--spacing) * 10);
+  border-radius: 50% 50% 50% calc(var(--radius) * 3);
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  font: 600 18px var(--editorial-font-serif);
+  transform: rotate(-5deg);
+}
+
+.editorial-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+  align-items: center;
+  gap: calc(var(--spacing) * 12);
+}
+
+.editorial-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 5);
+  min-width: 0;
+}
+
+.editorial-hero-copy h1 {
+  max-width: 13ch;
+}
+
+.editorial-description {
+  max-width: 54ch;
+}
+
+.editorial-entry {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 6);
+  min-width: 0;
+  padding: calc(var(--spacing) * 8);
+}
+
+.editorial-entry-actions {
+  display: grid;
+  gap: calc(var(--spacing) * 6);
+}
+
+.editorial-route {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: calc(var(--spacing) * 3);
+  min-width: 0;
+}
+
+.editorial-apply {
+  width: 100%;
+  text-align: start;
+}
+
+.editorial-text-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 3);
+  min-height: calc(var(--spacing) * 11);
+  color: hsl(var(--primary));
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.editorial-route-return .editorial-text-link + .editorial-text-link {
+  border-top: 1px solid hsl(var(--border));
+}
+
+.editorial-text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: var(--spacing);
+}
+
+.editorial-journey {
+  margin-top: calc(var(--spacing) * 12);
+}
+
+.editorial-journey-title {
+  margin: 0 0 calc(var(--spacing) * 4);
+}
+
+.editorial-stages {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  border-block: 1px solid hsl(var(--border));
+  list-style: none;
+}
+
+.editorial-stages li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  column-gap: calc(var(--spacing) * 3);
+  min-width: 0;
+  padding: calc(var(--spacing) * 5) calc(var(--spacing) * 4);
+}
+
+.editorial-stages li + li {
+  border-inline-start: 1px solid hsl(var(--border));
+}
+
+.editorial-stage-number {
+  grid-row: span 2;
+  margin-top: var(--spacing);
+  color: hsl(var(--accent));
+  font-family: var(--app-font-mono);
+  font-size: var(--type-body-min);
+  font-weight: 500;
+}
+
+.editorial-stage-copy {
+  display: grid;
+  gap: calc(var(--spacing) * 2);
+  min-width: 0;
+}
+
+.editorial-stage-copy > * {
+  margin: 0;
+}
+
+.editorial-stage-copy > :last-child {
+  color: hsl(var(--muted-foreground));
+}
+
+.editorial-foot {
+  display: flex;
+  justify-content: flex-start;
+  padding-top: calc(var(--spacing) * 6);
+}
+
+.editorial-privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 3);
+  max-width: 72ch;
+  color: hsl(var(--muted-foreground));
+}
+
+.editorial-privacy svg {
+  flex: none;
+  margin-top: var(--spacing);
+  color: hsl(var(--primary));
+}
+
+.editorial-landing a:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: var(--spacing);
+}
+
+@media (max-width: 1000px) {
+  .editorial-stages {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .editorial-stages li:nth-child(4) {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+
+  .editorial-stages li:nth-child(n + 4) {
+    border-top: 1px solid hsl(var(--border));
+  }
+}
+
+@media (max-width: 760px) {
+  .editorial-top,
+  .editorial-content {
+    --landing-gutter: calc(var(--spacing) * 8);
+  }
+
+  .editorial-top {
+    min-height: calc(var(--spacing) * 19);
+  }
+
+  .editorial-content {
+    padding-top: calc(var(--spacing) * 9);
+  }
+
+  .editorial-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: calc(var(--spacing) * 7);
+  }
+
+  .editorial-entry {
+    padding: calc(var(--spacing) * 6);
+  }
+
+  .editorial-stages {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .editorial-journey {
+    margin-top: calc(var(--spacing) * 8);
+  }
+
+  .editorial-stages li {
+    padding-block: calc(var(--spacing) * 4);
+    padding-inline: 0;
+  }
+
+  .editorial-stages li + li {
+    border-inline-start: 0;
+    border-top: 1px solid hsl(var(--border));
+  }
+}
+
+/* Keep the privacy note at the bottom of the screen instead of leaving a blank band below it. */
+.editorial-landing > main {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-landing > main > .editorial-content {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-landing > main > .editorial-content > .editorial-foot {
+  margin-top: auto;
+}
