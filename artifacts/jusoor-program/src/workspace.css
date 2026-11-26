@@ -2,6 +2,10 @@
 .workspace { min-height: 100dvh; display: flex; background: hsl(var(--background)); }
 .sidebar { width: 252px; flex: 0 0 252px; display: flex; flex-direction: column; padding: 27px 17px 16px; background: hsl(var(--sidebar)); color: hsl(var(--sidebar-foreground)); min-height: 100dvh; position: fixed; inset-block: 0; inset-inline-start: 0; z-index: 30; height: 100dvh; overflow-y: auto; overscroll-behavior: contain; }
 .brand { text-decoration: none; color: inherit; display: flex; align-items: center; gap: 11px; padding: 0 10px; min-width: 0; }
+.brand-logo { width: 36px; height: 36px; flex: none; object-fit: contain; border-radius: var(--radius); }
+.brand--official-logo { gap: 8px; }
+.brand--official-logo > span:last-child small { margin-top: 0; }
+.brand-logo--official { width: auto; height: 72px; flex: none; box-sizing: content-box; padding: 9px; object-fit: contain; border-radius: 0; }
 .brand-mark { width: 36px; height: 36px; border: 1px solid hsl(var(--sidebar-primary) / .55); display: grid; place-items: center; color: hsl(var(--sidebar-primary)); border-radius:var(--radius-lg); font: 700 22px var(--app-font-serif); }
 .brand > span:last-child { min-width: 0; flex: 1; }
 .brand b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 800 17px var(--app-font-serif); letter-spacing: -.04em; line-height: 1.1; }

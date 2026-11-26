@@ -6,6 +6,7 @@ import './role-access.css';
 import './session-recording.css';
 import './program-controls.css';
 import { PublicLanding } from './public-landing';
+import { getDefaultBrandAccessibleName, getDefaultBrandLogoUrl, isDefaultBrandName } from './public-branding';
 import { getBrandingThemeTokens, getPanelSurfaceColors } from './branding-contrast';
 import { getSessionProgramTimeZone, getSessionTimeIssue, sessionProgramField, sessionTimeIssueMessage } from './session-form-requirements';
 import { selectedOptionValues, updateMultiSelectValue } from './program-multiselect';
@@ -308,6 +309,10 @@ export function Shell({ children, staff, displayName }: { children: ReactNode; s
   const brandingQuery = useGetProgramBranding({ query: { queryKey: getGetProgramBrandingQueryKey() } });
   const branding = brandingQuery.data;
   const brandName = getDisplayBrandName(branding?.brandName);
+  const useDefaultWhiteBrandLogo = isDefaultBrandName(brandName);
+  const sidebarLogoUrl = useDefaultWhiteBrandLogo
+    ? getDefaultBrandLogoUrl('white')
+    : branding?.logoUrl;
   const specialistRoles = [...new Set(staff.programRoles.map(({ role }) => role))];
   const specialistItems = specialistRoles.map(role => ({
     href: `/${role}`,
@@ -323,7 +328,7 @@ export function Shell({ children, staff, displayName }: { children: ReactNode; s
   const initials = displayName.split(/\s+/).filter(Boolean).slice(0, 2).map(part => part[0]).join('').toUpperCase() || 'J';
   return <div className="workspace noise">
     <aside className="sidebar">
-       <Link href="/" className="brand" data-testid="link-brand">{branding?.logoUrl ? <img className="brand-logo" src={branding.logoUrl} alt="" /> : <span className="brand-mark">{brandName.slice(0, 1) || 'J'}</span>}<span><b>{brandName}</b><small>{t('PROGRAM HUB')}</small></span></Link>
+       <Link href="/" className={`brand${useDefaultWhiteBrandLogo ? ' brand--official-logo' : ''}`} data-testid="link-brand">{sidebarLogoUrl ? <img className={`brand-logo${useDefaultWhiteBrandLogo ? ' brand-logo--official' : ''}`} src={sidebarLogoUrl} alt={useDefaultWhiteBrandLogo ? getDefaultBrandAccessibleName() : ''} /> : <span className="brand-mark">{brandName.slice(0, 1) || 'J'}</span>}<span>{!useDefaultWhiteBrandLogo && <b>{brandName}</b>}<small>{t('PROGRAM HUB')}</small></span></Link>
         <nav className="side-nav" aria-label={t('Main navigation')}>{navGroups.map(({ group, items }) =>
           <div className="side-nav-group" role="group" aria-label={t(group)} key={group}>
             <span className="side-nav-group-label">{t(group)}</span>
@@ -1719,7 +1724,7 @@ function AuthLoading() {
 }
 
 function AuthStatusLogo() {
-  return <img className="auth-status-logo" src={`${import.meta.env.BASE_URL}jusoor-logo-color.png`} alt="Jusoor" />;
+  return <img className="auth-status-logo" src={getDefaultBrandLogoUrl('color')} alt={getDefaultBrandAccessibleName()} />;
 }
 
 function AccessDenied({ retry }: { retry?: () => void }) {

@@ -7,6 +7,18 @@ type PublicBranding = {
   accentColor?: string | null;
 };
 
+export function isDefaultBrandName(brandName: string): boolean {
+  return brandName.trim().toLowerCase() === 'jusoor';
+}
+
+export function getDefaultBrandLogoUrl(variant: 'color' | 'white'): string {
+  return `${import.meta.env.BASE_URL}jusoor-logo-${variant}.png`;
+}
+
+export function getDefaultBrandAccessibleName(): string {
+  return 'Jusoor';
+}
+
 export function usePublicBranding() {
   return useQuery<PublicBranding>({
     queryKey: ['/api/branding'],

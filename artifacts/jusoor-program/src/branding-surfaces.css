@@ -57,7 +57,6 @@
 .branding-preview-note{margin:12px 2px 0;color:hsl(var(--sidebar-foreground)/.58);font-size:var(--type-body-min);line-height:1.5}
 .branding-skeleton{height:180px;margin:0 0 12px;border-radius:var(--radius-lg);background:linear-gradient(90deg,hsl(var(--muted)) 20%,hsl(var(--card)) 48%,hsl(var(--muted)) 76%);background-size:220% 100%;animation:shimmer 1.5s ease infinite}
 .branding-error{min-height:280px;display:grid;justify-items:center;align-content:center;text-align:center;gap:9px;padding:22px}.branding-error h1{font:700 23px var(--app-font-serif);margin:4px}.branding-error p{color:hsl(var(--muted-foreground));font-size:var(--type-body-min)}
-.brand-logo{width:36px;height:36px;flex:none;object-fit:contain;border-radius:var(--radius)}
 .intake-logo-image{width:36px;height:36px;object-fit:contain;border-radius:var(--radius)}
 .offline-learning-note{display:flex;align-items:flex-start;gap:11px;padding:12px 14px;margin:0 0 14px;border:1px solid hsl(var(--primary)/.17);border-radius:var(--radius);background:hsl(var(--primary)/.055);color:hsl(var(--primary))}
 .offline-learning-note>svg{flex:0 0 auto;margin-top:2px}.offline-learning-note b,.offline-learning-note span{display:block}.offline-learning-note b{font-size:var(--type-body-min)}.offline-learning-note span{margin-top:4px;color:hsl(var(--muted-foreground));font-size:var(--type-body-min);line-height:1.55}
