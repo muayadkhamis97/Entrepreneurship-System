@@ -1715,19 +1715,23 @@ function AuthLanding() {
 }
 
 function AuthLoading() {
-  return <main className="auth-status-page"><div className="brand-mark">J</div><LanguageToggle /><p>{t('Loading…')}</p></main>;
+  return <main className="auth-status-page"><LanguageToggle /><AuthStatusLogo /><p>{t('Loading…')}</p></main>;
+}
+
+function AuthStatusLogo() {
+  return <img className="auth-status-logo" src={`${import.meta.env.BASE_URL}jusoor-logo-color.png`} alt="Jusoor" />;
 }
 
 function AccessDenied({ retry }: { retry?: () => void }) {
   useAppLanguage();
   const { signOut } = useClerk();
-  return <main className="auth-status-page"><LanguageToggle /><span className="denied-icon"><Shield size={21} /></span><div className="eyebrow">{t('STAFF ACCESS REQUIRED')}</div><h1 className="app-title">{t('This account isn’t approved yet.')}</h1><p>{t('Ask an admin to approve your verified email address, then sign in again.')}</p><div className="auth-actions">{retry && <button className="button button-outline" onClick={retry}>{t('Check access again')}</button>}<button className="button button-primary" onClick={() => void signOut({ redirectUrl: appRootPath })}><LogOut size={15} /> {t('Sign out')}</button></div></main>;
+  return <main className="auth-status-page"><LanguageToggle /><AuthStatusLogo /><span className="denied-icon"><Shield size={21} /></span><div className="eyebrow">{t('STAFF ACCESS REQUIRED')}</div><h1 className="app-title">{t('This account isn’t approved yet.')}</h1><p>{t('Ask an admin to approve your verified email address, then sign in again.')}</p><div className="auth-actions">{retry && <button className="button button-outline" onClick={retry}>{t('Check access again')}</button>}<button className="button button-primary" onClick={() => void signOut({ redirectUrl: appRootPath })}><LogOut size={15} /> {t('Sign out')}</button></div></main>;
 }
 
 function AccessCheckFailed({ retry, sessionExpired = false }: { retry: () => void; sessionExpired?: boolean }) {
   useAppLanguage();
   const { signOut } = useClerk();
-  return <main className="auth-status-page"><LanguageToggle /><span className="denied-icon"><CircleAlert size={21} /></span><div className="eyebrow">{t('ACCESS CHECK')}</div><h1 className="app-title">{t(sessionExpired ? 'Your sign-in needs refreshing.' : 'We couldn’t verify access.')}</h1><p>{t(sessionExpired ? 'Sign out, then sign in again to refresh your session.' : 'Your program data is still protected. Check your connection and try again.')}</p><div className="auth-actions"><button className="button button-outline" onClick={retry}>{t('Try again')}</button><button className="button button-primary" onClick={() => void signOut({ redirectUrl: appRootPath })}><LogOut size={15} /> {t('Sign out')}</button></div></main>;
+  return <main className="auth-status-page"><LanguageToggle /><AuthStatusLogo /><span className="denied-icon"><CircleAlert size={21} /></span><div className="eyebrow">{t('ACCESS CHECK')}</div><h1 className="app-title">{t(sessionExpired ? 'Your sign-in needs refreshing.' : 'We couldn’t verify access.')}</h1><p>{t(sessionExpired ? 'Sign out, then sign in again to refresh your session.' : 'Your program data is still protected. Check your connection and try again.')}</p><div className="auth-actions"><button className="button button-outline" onClick={retry}>{t('Try again')}</button><button className="button button-primary" onClick={() => void signOut({ redirectUrl: appRootPath })}><LogOut size={15} /> {t('Sign out')}</button></div></main>;
 }
 
 function AuthenticatedWorkspace() {

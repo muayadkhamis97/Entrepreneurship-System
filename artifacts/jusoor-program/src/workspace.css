@@ -484,6 +484,7 @@ textarea.form-control { height: auto; min-height: 73px; padding: 8px 9px; line-h
 .auth-form-note { position: absolute; bottom: 24px; inset-inline-start: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 40px); }
 .auth-status-page { min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 28px; text-align: center; background: hsl(var(--background)); }
 .auth-status-page > .brand-mark { width: 42px; height: 42px; margin-bottom: 22px; }
+.auth-status-page > .auth-status-logo { width: 72px; height: 72px; margin-bottom: 18px; object-fit: contain; }
 .auth-status-page > p { max-width: 490px; margin: 10px auto 0; font-size: var(--type-body-min); }
 .auth-status-page .auth-actions { justify-content: center; }
 .denied-icon { display: grid; place-items: center; width: 43px; height: 43px; margin-bottom: 18px; border-radius:var(--radius-lg); background: hsl(var(--accent) / .1); color: hsl(var(--accent)); }
