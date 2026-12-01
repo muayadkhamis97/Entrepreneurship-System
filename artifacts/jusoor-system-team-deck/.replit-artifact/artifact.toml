@@ -1,0 +1,28 @@
+kind = "slides"
+previewPath = "/jusoor-system-team-deck/"
+title = "Jusoor Entrepreneurship Program System"
+description = "A concise, 10-slide team presentation using the attached Jusoor PowerPoint template, with one illustrative screen for each role, current features and integrations, and discussion prompts."
+version = "1.0.0"
+id = "artifacts/jusoor-system-team-deck"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/jusoor-system-team-deck/" ]
+localPort = 21019
+
+[services.development]
+run = "pnpm --filter @workspace/jusoor-system-team-deck run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/jusoor-system-team-deck", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/jusoor-system-team-deck/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21019"
+BASE_PATH = "/jusoor-system-team-deck/"
