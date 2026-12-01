@@ -1,0 +1,763 @@
+{
+  "format": "replit.sdm",
+  "version": 1,
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "background": {
+    "kind": "solid",
+    "color": {
+      "kind": "token",
+      "token": "background"
+    }
+  },
+  "theme": {
+    "colors": {
+      "background": "#FFFFFF",
+      "surface": "#F8F7FA",
+      "foreground": "#1F3445",
+      "muted": "#526777",
+      "accent": "#3F6F8F",
+      "border": "#E8E2ED",
+      "brand": "#C0212E",
+      "brandDeep": "#8E1520",
+      "white": "#FFFFFF"
+    },
+    "fonts": {
+      "display": "DM Sans",
+      "body": "DM Sans"
+    }
+  },
+  "assets": {
+    "logoWhite": {
+      "src": "assets/tpl/image7.png",
+      "mimeType": "image/png",
+      "width": 915,
+      "height": 1604
+    },
+    "redMark": {
+      "src": "assets/template-red-mark.png",
+      "mimeType": "image/png",
+      "width": 375,
+      "height": 989
+    },
+    "redBar": {
+      "src": "assets/tpl/image6.png",
+      "mimeType": "image/png",
+      "width": 1755,
+      "height": 671
+    },
+    "coordinator": {
+      "src": "assets/role-coordinator.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 601
+    },
+    "staff": {
+      "src": "assets/role-staff.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 601
+    },
+    "participant": {
+      "src": "assets/role-participant.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 595
+    },
+    "trainer": {
+      "src": "assets/role-trainer.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 674
+    },
+    "mentor": {
+      "src": "assets/role-mentor.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 627
+    },
+    "judge": {
+      "src": "assets/role-judge.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 627
+    }
+  },
+  "elements": [
+    {
+      "id": "panel159",
+      "type": "shape",
+      "name": "Red banner",
+      "frame": {
+        "x": 24,
+        "y": 22,
+        "width": 440,
+        "height": 1038
+      },
+      "geometry": {
+        "kind": "path",
+        "viewBox": {
+          "width": 440,
+          "height": 1038
+        },
+        "path": "M 114 0 L 440 0 L 440 924 Q 440 1038 326 1038 L 0 1038 L 0 114 Q 0 0 114 0 Z"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        }
+      }
+    },
+    {
+      "id": "i160",
+      "type": "image",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 120,
+        "height": 211
+      },
+      "assetId": "logoWhite",
+      "fit": "contain",
+      "altText": "Jusoor logo"
+    },
+    {
+      "id": "t161",
+      "type": "text",
+      "frame": {
+        "x": 80,
+        "y": 300,
+        "width": 340,
+        "height": 30
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "ROLE SCOPE",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                },
+                "letterSpacingPt": 2
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t162",
+      "type": "text",
+      "frame": {
+        "x": 80,
+        "y": 344,
+        "width": 340,
+        "height": 300
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Participant and trainer",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 26,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                }
+              }
+            ],
+            "lineHeight": 1.08
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t163",
+      "type": "text",
+      "frame": {
+        "x": 80,
+        "y": 900,
+        "width": 330,
+        "height": 90
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Screens are illustrative previews of the system, not live program data.",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                }
+              }
+            ],
+            "lineHeight": 1.35
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t164",
+      "type": "text",
+      "frame": {
+        "x": 1760,
+        "y": 1000,
+        "width": 110,
+        "height": 30
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "06",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 600,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                }
+              }
+            ],
+            "lineHeight": 1.25,
+            "align": "right"
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "r165",
+      "type": "shape",
+      "frame": {
+        "x": 502,
+        "y": 45,
+        "width": 976,
+        "height": 452
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "roundRect",
+        "cornerRadius": 12
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "surface"
+        }
+      },
+      "stroke": {
+        "color": {
+          "kind": "token",
+          "token": "border"
+        },
+        "widthPt": 1
+      }
+    },
+    {
+      "id": "i166",
+      "type": "image",
+      "frame": {
+        "x": 510,
+        "y": 53,
+        "width": 960,
+        "height": 436
+      },
+      "assetId": "participant",
+      "fit": "cover",
+      "altText": "Illustrative preview of the Participant view"
+    },
+    {
+      "id": "t167",
+      "type": "text",
+      "frame": {
+        "x": 1520,
+        "y": 57,
+        "width": 340,
+        "height": 24
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "ILLUSTRATIVE PREVIEW",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                },
+                "letterSpacingPt": 2
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t168",
+      "type": "text",
+      "frame": {
+        "x": 1520,
+        "y": 85,
+        "width": 350,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Participant",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 22,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "brand"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "r169",
+      "type": "shape",
+      "frame": {
+        "x": 1520,
+        "y": 151,
+        "width": 60,
+        "height": 4
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        }
+      }
+    },
+    {
+      "id": "t170",
+      "type": "text",
+      "frame": {
+        "x": 1520,
+        "y": 177,
+        "width": 350,
+        "height": 312
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Follows the learning journey",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 11.5,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3,
+            "bullet": {
+              "kind": "character",
+              "character": "–"
+            },
+            "indentPt": 14,
+            "hangingIndentPt": 14,
+            "spaceAfterPt": 6
+          },
+          {
+            "runs": [
+              {
+                "text": "Submits assignments and workbooks",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 11.5,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3,
+            "bullet": {
+              "kind": "character",
+              "character": "–"
+            },
+            "indentPt": 14,
+            "hangingIndentPt": 14,
+            "spaceAfterPt": 6
+          },
+          {
+            "runs": [
+              {
+                "text": "Asks trainers questions",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 11.5,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3,
+            "bullet": {
+              "kind": "character",
+              "character": "–"
+            },
+            "indentPt": 14,
+            "hangingIndentPt": 14,
+            "spaceAfterPt": 6
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "r171",
+      "type": "shape",
+      "frame": {
+        "x": 502,
+        "y": 525,
+        "width": 976,
+        "height": 510
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "roundRect",
+        "cornerRadius": 12
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "surface"
+        }
+      },
+      "stroke": {
+        "color": {
+          "kind": "token",
+          "token": "border"
+        },
+        "widthPt": 1
+      }
+    },
+    {
+      "id": "i172",
+      "type": "image",
+      "frame": {
+        "x": 510,
+        "y": 533,
+        "width": 960,
+        "height": 494
+      },
+      "assetId": "trainer",
+      "fit": "cover",
+      "altText": "Illustrative preview of the Trainer view"
+    },
+    {
+      "id": "t173",
+      "type": "text",
+      "frame": {
+        "x": 1520,
+        "y": 537,
+        "width": 340,
+        "height": 24
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "ILLUSTRATIVE PREVIEW",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                },
+                "letterSpacingPt": 2
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t174",
+      "type": "text",
+      "frame": {
+        "x": 1520,
+        "y": 565,
+        "width": 350,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Trainer",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 22,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "brand"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "r175",
+      "type": "shape",
+      "frame": {
+        "x": 1520,
+        "y": 631,
+        "width": 60,
+        "height": 4
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        }
+      }
+    },
+    {
+      "id": "t176",
+      "type": "text",
+      "frame": {
+        "x": 1520,
+        "y": 657,
+        "width": 350,
+        "height": 370
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Delivers modules and sessions",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 11.5,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3,
+            "bullet": {
+              "kind": "character",
+              "character": "–"
+            },
+            "indentPt": 14,
+            "hangingIndentPt": 14,
+            "spaceAfterPt": 6
+          },
+          {
+            "runs": [
+              {
+                "text": "Answers founder questions",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 11.5,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3,
+            "bullet": {
+              "kind": "character",
+              "character": "–"
+            },
+            "indentPt": 14,
+            "hangingIndentPt": 14,
+            "spaceAfterPt": 6
+          },
+          {
+            "runs": [
+              {
+                "text": "Reviews submitted work",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 11.5,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3,
+            "bullet": {
+              "kind": "character",
+              "character": "–"
+            },
+            "indentPt": 14,
+            "hangingIndentPt": 14,
+            "spaceAfterPt": 6
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    }
+  ]
+}

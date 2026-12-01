@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "cover",
+    "position": 1,
+    "kind": "sdm",
+    "filepath": "src/data/slides/cover.sdm.yaml",
+    "title": "Jusoor Entrepreneurship Program System",
+    "description": "Cover: the purpose of the shared program workspace."
+  },
+  {
+    "id": "lifecycle",
+    "position": 2,
+    "kind": "sdm",
+    "filepath": "src/data/slides/lifecycle.sdm.yaml",
+    "title": "Program lifecycle",
+    "description": "Applications to bootcamp or hackathon, incubation, pitch day and demo-day grants."
+  },
+  {
+    "id": "operations",
+    "position": 3,
+    "kind": "sdm",
+    "filepath": "src/data/slides/operations.sdm.yaml",
+    "title": "Program operations",
+    "description": "Programs, businesses, applications, cohorts, assignments, invitations, sessions, attendance, updates and chat."
+  },
+  {
+    "id": "founder-learning",
+    "position": 4,
+    "kind": "sdm",
+    "filepath": "src/data/slides/founder-learning.sdm.yaml",
+    "title": "Founder learning",
+    "description": "Dashboard, schedules, modules, workbooks, assignments, trainer questions, teams and progress."
+  },
+  {
+    "id": "coordinator-staff",
+    "position": 5,
+    "kind": "sdm",
+    "filepath": "src/data/slides/coordinator-staff.sdm.yaml",
+    "title": "Coordinator and staff",
+    "description": "Two illustrative screens with the operational scope of coordinators and staff."
+  },
+  {
+    "id": "participant-trainer",
+    "position": 6,
+    "kind": "sdm",
+    "filepath": "src/data/slides/participant-trainer.sdm.yaml",
+    "title": "Participant and trainer",
+    "description": "Illustrative screens for founders and trainers."
+  },
+  {
+    "id": "mentor-judge",
+    "position": 7,
+    "kind": "sdm",
+    "filepath": "src/data/slides/mentor-judge.sdm.yaml",
+    "title": "Mentor and judge",
+    "description": "Illustrative screens for mentors and judges."
+  },
+  {
+    "id": "support-assessment-grants",
+    "position": 8,
+    "kind": "sdm",
+    "filepath": "src/data/slides/support-assessment-grants.sdm.yaml",
+    "title": "Mentoring, assessment and grants",
+    "description": "Mentoring and booking, reports, pitch assessment, awards, grant receipt and correction history."
+  },
+  {
+    "id": "insight-integrations",
+    "position": 9,
+    "kind": "sdm",
+    "filepath": "src/data/slides/insight-integrations.sdm.yaml",
+    "title": "Analytics and integrations",
+    "description": "Analytics, KPIs, reports and exports, plus Calendar, Sheets, Gmail and Zoom when authorized."
+  },
+  {
+    "id": "discussion",
+    "position": 10,
+    "kind": "sdm",
+    "filepath": "src/data/slides/discussion.sdm.yaml",
+    "title": "For discussion",
+    "description": "Pilot cohort, role owners, success measures, integration owners, grants workflow and future priorities."
+  }
+]

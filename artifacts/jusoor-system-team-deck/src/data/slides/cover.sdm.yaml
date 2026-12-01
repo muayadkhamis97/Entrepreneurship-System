@@ -1,0 +1,465 @@
+{
+  "format": "replit.sdm",
+  "version": 1,
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "background": {
+    "kind": "solid",
+    "color": {
+      "kind": "token",
+      "token": "brand"
+    }
+  },
+  "theme": {
+    "colors": {
+      "background": "#FFFFFF",
+      "surface": "#F8F7FA",
+      "foreground": "#1F3445",
+      "muted": "#526777",
+      "accent": "#3F6F8F",
+      "border": "#E8E2ED",
+      "brand": "#C0212E",
+      "brandDeep": "#8E1520",
+      "white": "#FFFFFF"
+    },
+    "fonts": {
+      "display": "DM Sans",
+      "body": "DM Sans"
+    }
+  },
+  "assets": {
+    "logoWhite": {
+      "src": "assets/tpl/image7.png",
+      "mimeType": "image/png",
+      "width": 915,
+      "height": 1604
+    },
+    "redMark": {
+      "src": "assets/template-red-mark.png",
+      "mimeType": "image/png",
+      "width": 375,
+      "height": 989
+    },
+    "redBar": {
+      "src": "assets/tpl/image6.png",
+      "mimeType": "image/png",
+      "width": 1755,
+      "height": 671
+    },
+    "coordinator": {
+      "src": "assets/role-coordinator.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 601
+    },
+    "staff": {
+      "src": "assets/role-staff.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 601
+    },
+    "participant": {
+      "src": "assets/role-participant.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 595
+    },
+    "trainer": {
+      "src": "assets/role-trainer.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 674
+    },
+    "mentor": {
+      "src": "assets/role-mentor.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 627
+    },
+    "judge": {
+      "src": "assets/role-judge.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 627
+    }
+  },
+  "elements": [
+    {
+      "id": "i1",
+      "type": "image",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 410,
+        "height": 1080
+      },
+      "assetId": "redMark",
+      "fit": "fill",
+      "altText": "Template brand mark"
+    },
+    {
+      "id": "i2",
+      "type": "image",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 120,
+        "height": 211
+      },
+      "assetId": "logoWhite",
+      "fit": "contain",
+      "altText": "Jusoor logo"
+    },
+    {
+      "id": "r3",
+      "type": "shape",
+      "frame": {
+        "x": 269,
+        "y": 812,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r4",
+      "type": "shape",
+      "frame": {
+        "x": 311,
+        "y": 812,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r5",
+      "type": "shape",
+      "frame": {
+        "x": 353,
+        "y": 812,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r6",
+      "type": "shape",
+      "frame": {
+        "x": 395,
+        "y": 812,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r7",
+      "type": "shape",
+      "frame": {
+        "x": 437,
+        "y": 812,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r8",
+      "type": "shape",
+      "frame": {
+        "x": 269,
+        "y": 854,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r9",
+      "type": "shape",
+      "frame": {
+        "x": 311,
+        "y": 854,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r10",
+      "type": "shape",
+      "frame": {
+        "x": 353,
+        "y": 854,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r11",
+      "type": "shape",
+      "frame": {
+        "x": 395,
+        "y": 854,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "r12",
+      "type": "shape",
+      "frame": {
+        "x": 437,
+        "y": 854,
+        "width": 30,
+        "height": 30
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "t13",
+      "type": "text",
+      "frame": {
+        "x": 520,
+        "y": 260,
+        "width": 900,
+        "height": 30
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "PROGRAM TEAM BRIEFING",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                },
+                "letterSpacingPt": 2
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t14",
+      "type": "text",
+      "frame": {
+        "x": 520,
+        "y": 310,
+        "width": 1250,
+        "height": 330
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Jusoor Entrepreneurship Program System",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 50,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                }
+              }
+            ],
+            "lineHeight": 1.04
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "r15",
+      "type": "shape",
+      "frame": {
+        "x": 524,
+        "y": 668,
+        "width": 120,
+        "height": 6
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "white"
+        }
+      }
+    },
+    {
+      "id": "t16",
+      "type": "text",
+      "frame": {
+        "x": 520,
+        "y": 706,
+        "width": 1100,
+        "height": 160
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "One shared workspace for guiding founders from applications to demo-day grants.",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 18,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                }
+              }
+            ],
+            "lineHeight": 1.35
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    }
+  ]
+}

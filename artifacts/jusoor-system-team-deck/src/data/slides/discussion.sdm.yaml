@@ -1,0 +1,1319 @@
+{
+  "format": "replit.sdm",
+  "version": 1,
+  "size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "background": {
+    "kind": "solid",
+    "color": {
+      "kind": "token",
+      "token": "background"
+    }
+  },
+  "theme": {
+    "colors": {
+      "background": "#FFFFFF",
+      "surface": "#F8F7FA",
+      "foreground": "#1F3445",
+      "muted": "#526777",
+      "accent": "#3F6F8F",
+      "border": "#E8E2ED",
+      "brand": "#C0212E",
+      "brandDeep": "#8E1520",
+      "white": "#FFFFFF"
+    },
+    "fonts": {
+      "display": "DM Sans",
+      "body": "DM Sans"
+    }
+  },
+  "assets": {
+    "logoWhite": {
+      "src": "assets/tpl/image7.png",
+      "mimeType": "image/png",
+      "width": 915,
+      "height": 1604
+    },
+    "redMark": {
+      "src": "assets/template-red-mark.png",
+      "mimeType": "image/png",
+      "width": 375,
+      "height": 989
+    },
+    "redBar": {
+      "src": "assets/tpl/image6.png",
+      "mimeType": "image/png",
+      "width": 1755,
+      "height": 671
+    },
+    "coordinator": {
+      "src": "assets/role-coordinator.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 601
+    },
+    "staff": {
+      "src": "assets/role-staff.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 601
+    },
+    "participant": {
+      "src": "assets/role-participant.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 595
+    },
+    "trainer": {
+      "src": "assets/role-trainer.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 674
+    },
+    "mentor": {
+      "src": "assets/role-mentor.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 627
+    },
+    "judge": {
+      "src": "assets/role-judge.png",
+      "mimeType": "image/png",
+      "width": 1310,
+      "height": 627
+    }
+  },
+  "elements": [
+    {
+      "id": "panel271",
+      "type": "shape",
+      "name": "Red banner",
+      "frame": {
+        "x": 24,
+        "y": 22,
+        "width": 560,
+        "height": 1038
+      },
+      "geometry": {
+        "kind": "path",
+        "viewBox": {
+          "width": 560,
+          "height": 1038
+        },
+        "path": "M 114 0 L 560 0 L 560 924 Q 560 1038 446 1038 L 0 1038 L 0 114 Q 0 0 114 0 Z"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        }
+      }
+    },
+    {
+      "id": "i272",
+      "type": "image",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 120,
+        "height": 211
+      },
+      "assetId": "logoWhite",
+      "fit": "contain",
+      "altText": "Jusoor logo"
+    },
+    {
+      "id": "t273",
+      "type": "text",
+      "frame": {
+        "x": 84,
+        "y": 300,
+        "width": 450,
+        "height": 30
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "FOR DISCUSSION",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                },
+                "letterSpacingPt": 2
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t274",
+      "type": "text",
+      "frame": {
+        "x": 84,
+        "y": 346,
+        "width": 450,
+        "height": 360
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Decisions we need from the team",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 30,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                }
+              }
+            ],
+            "lineHeight": 1.08
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t275",
+      "type": "text",
+      "frame": {
+        "x": 84,
+        "y": 720,
+        "width": 440,
+        "height": 260
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Agreeing these lets us start a pilot with clear ownership.",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 12,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                }
+              }
+            ],
+            "lineHeight": 1.4
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t276",
+      "type": "text",
+      "frame": {
+        "x": 1760,
+        "y": 1000,
+        "width": 110,
+        "height": 30
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "10",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 600,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                }
+              }
+            ],
+            "lineHeight": 1.25,
+            "align": "right"
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t277",
+      "type": "text",
+      "frame": {
+        "x": 690,
+        "y": 70,
+        "width": 70,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "01",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 22,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "brand"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t278",
+      "type": "text",
+      "frame": {
+        "x": 780,
+        "y": 72,
+        "width": 420,
+        "height": 50
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Pilot cohort",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 17,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t279",
+      "type": "text",
+      "frame": {
+        "x": 1180,
+        "y": 76,
+        "width": 680,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Which cohort runs first, and when?",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 13,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "l280",
+      "type": "line",
+      "frame": {
+        "x": 690,
+        "y": 162,
+        "width": 1170,
+        "height": 1
+      },
+      "points": [
+        {
+          "x": 690,
+          "y": 162
+        },
+        {
+          "x": 1860,
+          "y": 162
+        }
+      ],
+      "stroke": {
+        "color": {
+          "kind": "token",
+          "token": "border"
+        },
+        "widthPt": 1
+      }
+    },
+    {
+      "id": "t281",
+      "type": "text",
+      "frame": {
+        "x": 690,
+        "y": 188,
+        "width": 70,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "02",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 22,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "brand"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t282",
+      "type": "text",
+      "frame": {
+        "x": 780,
+        "y": 190,
+        "width": 420,
+        "height": 50
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Role owners",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 17,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t283",
+      "type": "text",
+      "frame": {
+        "x": 1180,
+        "y": 194,
+        "width": 680,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Who owns each role and its access?",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 13,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "l284",
+      "type": "line",
+      "frame": {
+        "x": 690,
+        "y": 280,
+        "width": 1170,
+        "height": 1
+      },
+      "points": [
+        {
+          "x": 690,
+          "y": 280
+        },
+        {
+          "x": 1860,
+          "y": 280
+        }
+      ],
+      "stroke": {
+        "color": {
+          "kind": "token",
+          "token": "border"
+        },
+        "widthPt": 1
+      }
+    },
+    {
+      "id": "t285",
+      "type": "text",
+      "frame": {
+        "x": 690,
+        "y": 306,
+        "width": 70,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "03",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 22,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "brand"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t286",
+      "type": "text",
+      "frame": {
+        "x": 780,
+        "y": 308,
+        "width": 420,
+        "height": 50
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Success measures",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 17,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t287",
+      "type": "text",
+      "frame": {
+        "x": 1180,
+        "y": 312,
+        "width": 680,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Which measures define a good pilot?",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 13,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "l288",
+      "type": "line",
+      "frame": {
+        "x": 690,
+        "y": 398,
+        "width": 1170,
+        "height": 1
+      },
+      "points": [
+        {
+          "x": 690,
+          "y": 398
+        },
+        {
+          "x": 1860,
+          "y": 398
+        }
+      ],
+      "stroke": {
+        "color": {
+          "kind": "token",
+          "token": "border"
+        },
+        "widthPt": 1
+      }
+    },
+    {
+      "id": "t289",
+      "type": "text",
+      "frame": {
+        "x": 690,
+        "y": 424,
+        "width": 70,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "04",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 22,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "brand"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t290",
+      "type": "text",
+      "frame": {
+        "x": 780,
+        "y": 426,
+        "width": 420,
+        "height": 50
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Integration owners",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 17,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t291",
+      "type": "text",
+      "frame": {
+        "x": 1180,
+        "y": 430,
+        "width": 680,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Who authorizes Calendar, Sheets, Gmail and Zoom?",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 13,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "l292",
+      "type": "line",
+      "frame": {
+        "x": 690,
+        "y": 516,
+        "width": 1170,
+        "height": 1
+      },
+      "points": [
+        {
+          "x": 690,
+          "y": 516
+        },
+        {
+          "x": 1860,
+          "y": 516
+        }
+      ],
+      "stroke": {
+        "color": {
+          "kind": "token",
+          "token": "border"
+        },
+        "widthPt": 1
+      }
+    },
+    {
+      "id": "t293",
+      "type": "text",
+      "frame": {
+        "x": 690,
+        "y": 542,
+        "width": 70,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "05",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 22,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "brand"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t294",
+      "type": "text",
+      "frame": {
+        "x": 780,
+        "y": 544,
+        "width": 420,
+        "height": 50
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Grants workflow",
+                "font": {
+                  "kind": "token",
+                  "token": "display"
+                },
+                "sizePt": 17,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t295",
+      "type": "text",
+      "frame": {
+        "x": 1180,
+        "y": 548,
+        "width": 680,
+        "height": 60
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Who approves awards, receipt and corrections?",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 13,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "l296",
+      "type": "line",
+      "frame": {
+        "x": 690,
+        "y": 634,
+        "width": 1170,
+        "height": 1
+      },
+      "points": [
+        {
+          "x": 690,
+          "y": 634
+        },
+        {
+          "x": 1860,
+          "y": 634
+        }
+      ],
+      "stroke": {
+        "color": {
+          "kind": "token",
+          "token": "border"
+        },
+        "widthPt": 1
+      }
+    },
+    {
+      "id": "r297",
+      "type": "shape",
+      "frame": {
+        "x": 690,
+        "y": 690,
+        "width": 1170,
+        "height": 290
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "roundRect",
+        "cornerRadius": 10
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "background"
+        }
+      },
+      "stroke": {
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        },
+        "widthPt": 1.5,
+        "dash": "dash"
+      }
+    },
+    {
+      "id": "r298",
+      "type": "shape",
+      "frame": {
+        "x": 726,
+        "y": 724,
+        "width": 260,
+        "height": 40
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "roundRect",
+        "cornerRadius": 20
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        }
+      }
+    },
+    {
+      "id": "t299",
+      "type": "text",
+      "frame": {
+        "x": 726,
+        "y": 724,
+        "width": 260,
+        "height": 40
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "FUTURE PRIORITIES",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 9,
+                "weight": 700,
+                "color": {
+                  "kind": "token",
+                  "token": "white"
+                },
+                "letterSpacingPt": 2
+              }
+            ],
+            "lineHeight": 1.25,
+            "align": "center"
+          }
+        ],
+        "verticalAlign": "middle",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "t300",
+      "type": "text",
+      "frame": {
+        "x": 1010,
+        "y": 728,
+        "width": 820,
+        "height": 40
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Not in the current scope. To be ranked after the pilot.",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 11,
+                "weight": 400,
+                "color": {
+                  "kind": "token",
+                  "token": "muted"
+                }
+              }
+            ],
+            "lineHeight": 1.25
+          }
+        ],
+        "verticalAlign": "middle",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "r301",
+      "type": "shape",
+      "frame": {
+        "x": 726,
+        "y": 800,
+        "width": 4,
+        "height": 130
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        }
+      }
+    },
+    {
+      "id": "t302",
+      "type": "text",
+      "frame": {
+        "x": 752,
+        "y": 800,
+        "width": 320,
+        "height": 140
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Find support engagements by business or topic",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 13,
+                "weight": 500,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "r303",
+      "type": "shape",
+      "frame": {
+        "x": 1106,
+        "y": 800,
+        "width": 4,
+        "height": 130
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        }
+      }
+    },
+    {
+      "id": "t304",
+      "type": "text",
+      "frame": {
+        "x": 1132,
+        "y": 800,
+        "width": 320,
+        "height": 140
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Review grant decisions by award status",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 13,
+                "weight": 500,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    {
+      "id": "r305",
+      "type": "shape",
+      "frame": {
+        "x": 1486,
+        "y": 800,
+        "width": 4,
+        "height": 130
+      },
+      "geometry": {
+        "kind": "preset",
+        "preset": "rect"
+      },
+      "fill": {
+        "kind": "solid",
+        "color": {
+          "kind": "token",
+          "token": "brand"
+        }
+      }
+    },
+    {
+      "id": "t306",
+      "type": "text",
+      "frame": {
+        "x": 1512,
+        "y": 800,
+        "width": 320,
+        "height": 140
+      },
+      "body": {
+        "paragraphs": [
+          {
+            "runs": [
+              {
+                "text": "Let judges discard an unfinished draft",
+                "font": {
+                  "kind": "token",
+                  "token": "body"
+                },
+                "sizePt": 13,
+                "weight": 500,
+                "color": {
+                  "kind": "token",
+                  "token": "foreground"
+                }
+              }
+            ],
+            "lineHeight": 1.3
+          }
+        ],
+        "verticalAlign": "top",
+        "insetsPt": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    }
+  ]
+}
